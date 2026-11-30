@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Nortick/break-time.git
-    commit_sha: 8f7c17a80789f26d09b62f2fa38b6a3497cf9a4b
+    commit_sha: ee7c296814975c870ba4ef2dba9d7c1b1ec29e48
 category: clocks
 short_description: A tiny pixel worker changes every digit his own way, plus a focus timer
 description: |-
@@ -11,10 +11,12 @@ description: |-
   Press Start for a focus timer: he counts your focus time down the same way, lets you know when it's over, and a break follows. Turn the wheel to add or take off 5 minutes.
 
   Settings: 12/24-hour clock, focus and break length, sound, night mode, 8 backgrounds and a New Year garland. Starts muted: hold OK to turn the sound on.
-changelog: First release
+changelog: Two new screenshots that show the worker at work.
 screenshots:
   - screenshots/front-2.png
   - screenshots/front-4.png
   - screenshots/front-5.png
+  - screenshots/front-6.png
+  - screenshots/front-7.png
 back_screenshots:
   - screenshots/back-2.png
