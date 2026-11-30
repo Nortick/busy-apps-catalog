@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Nortick/wick.git
-    commit_sha: e5ca8186eefff5f33f51ebe026841bf4e8d27b2b
+    commit_sha: d7e22c8500411a0f58e68b64babd17e306289ae9
 category: productivity
 short_description: Focus timer with tracks, a shared focus mode and a fuse that burns down.
 description: |-
@@ -18,6 +18,20 @@ description: |-
 
   While you work, a fuse in the track colour burns down behind the digits; the burnt part of every text turns dark grey. During a break the fuse is green and fills up like a charge. Phase changes fade through black, the digits turn white and run up to the new time.
 
+  ## LED
+
+  The LED shows what the timer is doing; it changes only at these moments and stays until the next one:
+
+  - a track starts, or a pause ends: the track colour;
+  - pause: the track colour, dimmed;
+  - a focus phase ends, a phase is skipped with a long OK, or a health break starts: green;
+  - a break ends: the track colour;
+  - a daily goal is reached: amber.
+
+  ## Standby
+
+  When no timer runs, the screen cycles through the track name, START?, today's time and button hints. With Standby set to **Day in bars** it also shows today as 24 hourly bars: the height is the minutes worked in that hour, the colour is the track worked most in it, and a white mark under the bars shows the current hour (the day starts at the "New day starts at" time). With **Clock** it shows only the time.
+
   ## Buttons
 
   | Button | Action |
@@ -31,7 +45,10 @@ description: |-
   ## Settings
 
   Everything is set in the app settings on the phone or the web: tracks (mode, name, colour, countdown length, daily goal, auto start), Focus mode, timer screen length, standby (day in bars or clock), screen off after idle, health breaks, sounds (quiet at night), the time a new day starts, goal screen.
-changelog: "First version: up to 3 tracks, count up / countdown / shared focus mode, burning fuse with charging breaks, phase transitions, track reset and statistics on the buttons."
+changelog: |-
+  1.0.1: Day in bars standby draws today as hourly bars; the description says when the LED lights up; the fuse setting is now called Burning fuse.
+
+  1.0.0: first version: up to 3 tracks, count up / countdown / shared focus mode, burning fuse with charging breaks, phase transitions, track reset and statistics on the buttons.
 screenshots:
   - screenshots/front-1.png
   - screenshots/front-2.png
